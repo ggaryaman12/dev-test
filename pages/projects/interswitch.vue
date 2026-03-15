@@ -1,26 +1,26 @@
 <script setup lang="ts">
 useHead({
-  title: 'Interswitch | Aduragbemi Abiola',
+  title: 'Interswitch | Radhika Atolia',
   meta: [
     {
       property: 'og:title',
-      content: 'Interswitch | Aduragbemi Abiola'
+      content: 'Interswitch | Radhika Atolia'
     },
     {
       name: 'twitter:title',
-      content: 'Interswitch | Aduragbemi Abiola'
+      content: 'Interswitch | Radhika Atolia'
     },
     {
       name: 'description',
-      content: 'Design process, challenges faced, and lessons learned by product designer, Aduragbemi Abiola, while working at Interswitch.'
+      content: 'Design process, challenges faced, and lessons learned by product designer, Radhika Atolia, while working at Interswitch.'
     },
     {
       property: 'og:description',
-      content: 'Design process, challenges faced, and lessons learned by product designer, Aduragbemi Abiola, while working at Interswitch.'
+      content: 'Design process, challenges faced, and lessons learned by product designer, Radhika Atolia, while working at Interswitch.'
     },
     {
       name: 'twitter:description',
-      content: 'Design process, challenges faced, and lessons learned by product designer, Aduragbemi Abiola, while working at Interswitch.'
+      content: 'Design process, challenges faced, and lessons learned by product designer, Radhika Atolia, while working at Interswitch.'
     },
     {
       property: 'og:url',

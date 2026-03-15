@@ -1,26 +1,26 @@
 <script setup lang="ts">
 useHead({
-  title: 'Kólé | Aduragbemi Abiola',
+  title: 'Kólé | Radhika Atolia',
   meta: [
     {
       property: 'og:title',
-      content: 'Kólé | Aduragbemi Abiola'
+      content: 'Kólé | Radhika Atolia'
     },
     {
       name: 'twitter:title',
-      content: 'Kólé | Aduragbemi Abiola'
+      content: 'Kólé | Radhika Atolia'
     },
     {
       name: 'description',
-      content: 'Design process, challenges faced, and lessons learned by product designer, Aduragbemi Abiola, while working on Kólé.'
+      content: 'Design process, challenges faced, and lessons learned by product designer, Radhika Atolia, while working on Kólé.'
     },
     {
       property: 'og:description',
-      content: 'Design process, challenges faced, and lessons learned by product designer, Aduragbemi Abiola, while working on Kólé.'
+      content: 'Design process, challenges faced, and lessons learned by product designer, Radhika Atolia, while working on Kólé.'
     },
     {
       name: 'twitter:description',
-      content: 'Design process, challenges faced, and lessons learned by product designer, Aduragbemi Abiola, while working on Kólé.'
+      content: 'Design process, challenges faced, and lessons learned by product designer, Radhika Atolia, while working on Kólé.'
     },
     {
       property: 'og:url',

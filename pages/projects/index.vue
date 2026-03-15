@@ -10,27 +10,27 @@ const store = usePreloadImagesStore()
 const { imagesHaveLoaded } = storeToRefs(store)
 
 useHead({
-  title: 'Projects | Aduragbemi Abiola',
+  title: 'Projects | Radhika Atolia',
   meta: [
     {
       property: 'og:title',
-      content: 'Projects | Aduragbemi Abiola'
+      content: 'Projects | Radhika Atolia'
     },
     {
       name: 'twitter:title',
-      content: 'Projects | Aduragbemi Abiola'
+      content: 'Projects | Radhika Atolia'
     },
     {
       name: 'description',
-      content: 'Projects worked on by Aduragbemi Abiola, a product designer with over two years of experience creating user-centric digital experiences via design.'
+      content: 'Projects worked on by Radhika Atolia, a product designer with over two years of experience creating user-centric digital experiences via design.'
     },
     {
       property: 'og:description',
-      content: 'Projects worked on by Aduragbemi Abiola, a product designer with over two years of experience creating user-centric digital experiences via design.'
+      content: 'Projects worked on by Radhika Atolia, a product designer with over two years of experience creating user-centric digital experiences via design.'
     },
     {
       name: 'twitter:description',
-      content: 'Projects worked on by Aduragbemi Abiola, a product designer with over two years of experience creating user-centric digital experiences via design.'
+      content: 'Projects worked on by Radhika Atolia, a product designer with over two years of experience creating user-centric digital experiences via design.'
     },
     {
       property: 'og:url',

@@ -1,26 +1,26 @@
 <script setup lang="ts">
 useHead({
-  title: 'ErrandPay | Aduragbemi Abiola',
+  title: 'ErrandPay | Radhika Atolia',
   meta: [
     {
       property: 'og:title',
-      content: 'ErrandPay | Aduragbemi Abiola'
+      content: 'ErrandPay | Radhika Atolia'
     },
     {
       name: 'twitter:title',
-      content: 'ErrandPay | Aduragbemi Abiola'
+      content: 'ErrandPay | Radhika Atolia'
     },
     {
       name: 'description',
-      content: 'Design process, challenges faced, and lessons learned by product designer, Aduragbemi Abiola, while working on ErrandPay.'
+      content: 'Design process, challenges faced, and lessons learned by product designer, Radhika Atolia, while working on ErrandPay.'
     },
     {
       property: 'og:description',
-      content: 'Design process, challenges faced, and lessons learned by product designer, Aduragbemi Abiola, while working on ErrandPay.'
+      content: 'Design process, challenges faced, and lessons learned by product designer, Radhika Atolia, while working on ErrandPay.'
     },
     {
       name: 'twitter:description',
-      content: 'Design process, challenges faced, and lessons learned by product designer, Aduragbemi Abiola, while working on ErrandPay.'
+      content: 'Design process, challenges faced, and lessons learned by product designer, Radhika Atolia, while working on ErrandPay.'
     },
     {
       property: 'og:url',

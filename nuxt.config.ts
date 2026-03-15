@@ -27,7 +27,7 @@ export default defineNuxtConfig({
         },
         {
           property: 'og:site:name',
-          content: 'Aduragbemi Abiola'
+          content: 'Radhika Atolia'
         },
         {
           property: 'og:image',

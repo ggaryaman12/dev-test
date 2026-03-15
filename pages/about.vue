@@ -1,26 +1,26 @@
 <script setup lang="ts">
 useHead({
-  title: 'About | Aduragbemi Abiola',
+  title: 'About | Radhika Atolia',
   meta: [
     {
       property: 'og:title',
-      content: 'About | Aduragbemi Abiola'
+      content: 'About | Radhika Atolia'
     },
     {
       name: 'twitter:title',
-      content: 'About | Aduragbemi Abiola'
+      content: 'About | Radhika Atolia'
     },
     {
       name: 'description',
-      content: 'Find out about Aduragbemi Abiola, a product designer with over two years of experience creating user-centric digital experiences via design.'
+      content: 'Find out about Radhika Atolia, a product designer with over two years of experience creating user-centric digital experiences via design.'
     },
     {
       property: 'og:description',
-      content: 'Find out about Aduragbemi Abiola, a product designer with over two years of experience creating user-centric digital experiences via design.'
+      content: 'Find out about Radhika Atolia, a product designer with over two years of experience creating user-centric digital experiences via design.'
     },
     {
       name: 'twitter:description',
-      content: 'Find out about Aduragbemi Abiola, a product designer with over two years of experience creating user-centric digital experiences via design.'
+      content: 'Find out about Radhika Atolia, a product designer with over two years of experience creating user-centric digital experiences via design.'
     },
     {
       property: 'og:url',
@@ -164,7 +164,7 @@ const testimonials = [
     headshot: 'timilehin-oladunni.webp',
     position: 'Software Engineer',
     company: 'Periculum',
-    testimonial: 'Aduragbemi Abiola is a talented individual with a keen eye for detail and a strong work ethic. They are able to take complex design challenges and translate them into clear and effective solutions. In addition, Aduragbemi Abiola is a great communicator and is always willing to collaborate and take feedback in order to deliver the best possible results. Overall, I have no doubt that Aduragbemi Abiola would be a valuable asset to any design team and I wholeheartedly recommend them for any UI/UX design needs.'
+    testimonial: 'Radhika Atolia is a talented individual with a keen eye for detail and a strong work ethic. They are able to take complex design challenges and translate them into clear and effective solutions. In addition, Radhika Atolia is a great communicator and is always willing to collaborate and take feedback in order to deliver the best possible results. Overall, I have no doubt that Radhika Atolia would be a valuable asset to any design team and I wholeheartedly recommend them for any UI/UX design needs.'
   },
   {
     name: 'Oladipupo Durojaiye',
